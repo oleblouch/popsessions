@@ -5170,6 +5170,14 @@
         "lang": "fr",
         "name": [
             "Francis_Cabrel",
+            "Octobre"
+        ],
+        "path": "songs_fr/Francis_Cabrel-Octobre.txt"
+    },
+    {
+        "lang": "fr",
+        "name": [
+            "Francis_Cabrel",
             "Petite_Marie"
         ],
         "path": "songs_fr/Francis_Cabrel-Petite_Marie.txt"
@@ -5724,6 +5732,14 @@
             "Le_R\u00eave_Du_P\u00eacheur"
         ],
         "path": "songs_fr/Laurent_Voulzy-Le_R\u00eave_Du_P\u00eacheur.txt"
+    },
+    {
+        "lang": "fr",
+        "name": [
+            "Laurent_Voulzy",
+            "Le_coeur_grenadine"
+        ],
+        "path": "songs_fr/Laurent_Voulzy-Le_coeur_grenadine.txt"
     },
     {
         "lang": "fr",
