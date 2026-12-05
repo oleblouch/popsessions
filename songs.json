@@ -4353,6 +4353,14 @@
     {
         "lang": "en",
         "name": [
+            "Tracy_Chapman",
+            "Talkin_bout_a_revolution"
+        ],
+        "path": "songs/Tracy_Chapman-Talkin_bout_a_revolution.txt"
+    },
+    {
+        "lang": "en",
+        "name": [
             "Travis",
             "Sing"
         ],
@@ -4733,6 +4741,30 @@
     {
         "lang": "fr",
         "name": [
+            "Bourvil",
+            "La_Ballade_Irlandaise"
+        ],
+        "path": "songs_fr/Bourvil-La_Ballade_Irlandaise.txt"
+    },
+    {
+        "lang": "fr",
+        "name": [
+            "Bourvil",
+            "La_Tendresse"
+        ],
+        "path": "songs_fr/Bourvil-La_Tendresse.txt"
+    },
+    {
+        "lang": "fr",
+        "name": [
+            "Bourvil",
+            "Le_bal_perdu"
+        ],
+        "path": "songs_fr/Bourvil-Le_bal_perdu.txt"
+    },
+    {
+        "lang": "fr",
+        "name": [
             "Calogero",
             "En_Apesanteur"
         ],
@@ -4973,6 +5005,30 @@
             "Les_Yeux_Ouverts"
         ],
         "path": "songs_fr/Enzo_Enzo-Les_Yeux_Ouverts.txt"
+    },
+    {
+        "lang": "fr",
+        "name": [
+            "Etienne_Daho",
+            "Comme_un_boomerang"
+        ],
+        "path": "songs_fr/Etienne_Daho-Comme_un_boomerang.txt"
+    },
+    {
+        "lang": "fr",
+        "name": [
+            "Etienne_Daho",
+            "Des_heures_hindoues"
+        ],
+        "path": "songs_fr/Etienne_Daho-Des_heures_hindoues.txt"
+    },
+    {
+        "lang": "fr",
+        "name": [
+            "Etienne_Daho",
+            "Le_premier_jour_du_reste_de_ta_vie"
+        ],
+        "path": "songs_fr/Etienne_Daho-Le_premier_jour_du_reste_de_ta_vie.txt"
     },
     {
         "lang": "fr",
