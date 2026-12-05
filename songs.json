@@ -4596,6 +4596,14 @@
     {
         "lang": "fr",
         "name": [
+            "Adele_Castillon",
+            "Et\u00e9_avec_toi"
+        ],
+        "path": "songs_fr/Adele_Castillon-Et\u00e9_avec_toi.txt"
+    },
+    {
+        "lang": "fr",
+        "name": [
             "Alain_Bashung",
             "La_Nuit_Je_Mens"
         ],
@@ -5041,6 +5049,14 @@
     {
         "lang": "fr",
         "name": [
+            "Feu_Chatterton",
+            "Fou_\u00e0_lier"
+        ],
+        "path": "songs_fr/Feu_Chatterton-Fou_\u00e0_lier.txt"
+    },
+    {
+        "lang": "fr",
+        "name": [
             "France_Gall",
             "Ella_Elle_La"
         ],
@@ -5181,6 +5197,22 @@
             "Tous_Les_Gar\u00e7ons_Et_Les_Filles"
         ],
         "path": "songs_fr/Fran\u00e7oise_Hardy-Tous_Les_Gar\u00e7ons_Et_Les_Filles.txt"
+    },
+    {
+        "lang": "fr",
+        "name": [
+            "Gaetan_Roussel",
+            "Help_myself"
+        ],
+        "path": "songs_fr/Gaetan_Roussel-Help_myself.txt"
+    },
+    {
+        "lang": "fr",
+        "name": [
+            "Gaetan_Roussel",
+            "Les_belles_choses"
+        ],
+        "path": "songs_fr/Gaetan_Roussel-Les_belles_choses.txt"
     },
     {
         "lang": "fr",
@@ -6101,6 +6133,14 @@
     {
         "lang": "fr",
         "name": [
+            "Myl\u00e8ne_Farmer",
+            "Sans_contrefacon"
+        ],
+        "path": "songs_fr/Myl\u00e8ne_Farmer-Sans_contrefacon.txt"
+    },
+    {
+        "lang": "fr",
+        "name": [
             "Niagara",
             "Jai_Vu"
         ],
@@ -6366,6 +6406,14 @@
     {
         "lang": "fr",
         "name": [
+            "Stromae",
+            "Alors_on_danse"
+        ],
+        "path": "songs_fr/Stromae-Alors_on_danse.txt"
+    },
+    {
+        "lang": "fr",
+        "name": [
             "St\u00e9phane_Eicher",
             "Pas_d'ami_comme_toi"
         ],
@@ -6394,6 +6442,14 @@
             "Le_Jerk"
         ],
         "path": "songs_fr/Thierry_Hazard-Le_Jerk.txt"
+    },
+    {
+        "lang": "fr",
+        "name": [
+            "Tonton_David",
+            "Sur_et_certain"
+        ],
+        "path": "songs_fr/Tonton_David-Sur_et_certain.txt"
     },
     {
         "lang": "fr",
