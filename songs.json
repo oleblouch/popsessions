@@ -227,6 +227,14 @@
     {
         "lang": "en",
         "name": [
+            "Benson_Boone",
+            "Mystical_Magical"
+        ],
+        "path": "songs/Benson_Boone-Mystical_Magical.txt"
+    },
+    {
+        "lang": "en",
+        "name": [
             "Betty_Everett",
             "The_Shoop_Shoop_Song_Its_In_His_Kiss"
         ],
