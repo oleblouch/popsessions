@@ -1693,6 +1693,14 @@
     {
         "lang": "en",
         "name": [
+            "Kiss",
+            "I_was_made_for_lovin_you"
+        ],
+        "path": "songs/Kiss-I_was_made_for_lovin_you.txt"
+    },
+    {
+        "lang": "en",
+        "name": [
             "Lali_Puna",
             "Micronomic"
         ],
