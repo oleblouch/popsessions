@@ -6582,6 +6582,14 @@
     {
         "lang": "fr",
         "name": [
+            "William_Sheller",
+            "Un_homme_heureux"
+        ],
+        "path": "songs_fr/William_Sheller-Un_homme_heureux.txt"
+    },
+    {
+        "lang": "fr",
+        "name": [
             "Zaho_de_Sagazan",
             "La_Symphonie_Des_\u00c9clairs"
         ],
