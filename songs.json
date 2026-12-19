@@ -5009,6 +5009,14 @@
     {
         "lang": "fr",
         "name": [
+            "ESTL",
+            "Te_rencontrer_encore"
+        ],
+        "path": "songs_fr/ESTL-Te_rencontrer_encore.txt"
+    },
+    {
+        "lang": "fr",
+        "name": [
             "Elli_et_Jacno",
             "Main_Dans_La_Main"
         ],
@@ -5305,6 +5313,14 @@
     {
         "lang": "fr",
         "name": [
+            "Gims",
+            "Ciel"
+        ],
+        "path": "songs_fr/Gims-Ciel.txt"
+    },
+    {
+        "lang": "fr",
+        "name": [
             "Gr\u00e9goire",
             "Toi_Plus_Moi"
         ],
@@ -5519,6 +5535,14 @@
             "En_Rouge_Et_Noir"
         ],
         "path": "songs_fr/Jeanne_Mas-En_Rouge_Et_Noir.txt"
+    },
+    {
+        "lang": "fr",
+        "name": [
+            "Jeck_et_Carla",
+            "La_recette"
+        ],
+        "path": "songs_fr/Jeck_et_Carla-La_recette.txt"
     },
     {
         "lang": "fr",
@@ -5880,10 +5904,26 @@
     {
         "lang": "fr",
         "name": [
+            "Louane",
+            "Secret"
+        ],
+        "path": "songs_fr/Louane-Secret.txt"
+    },
+    {
+        "lang": "fr",
+        "name": [
             "Louise_Attaque",
             "Jtemm\u00e8ne_Au_Vent"
         ],
         "path": "songs_fr/Louise_Attaque-Jtemm\u00e8ne_Au_Vent.txt"
+    },
+    {
+        "lang": "fr",
+        "name": [
+            "Luiza",
+            "Soleil_bleu"
+        ],
+        "path": "songs_fr/Luiza-Soleil_bleu.txt"
     },
     {
         "lang": "fr",
@@ -6253,6 +6293,14 @@
     {
         "lang": "fr",
         "name": [
+            "Oria",
+            "Soir\u00e9e_mondaine"
+        ],
+        "path": "songs_fr/Oria-Soir\u00e9e_mondaine.txt"
+    },
+    {
+        "lang": "fr",
+        "name": [
             "Partenaire_Particulier",
             "Partenaire_Particulier"
         ],
@@ -6398,6 +6446,22 @@
     {
         "lang": "fr",
         "name": [
+            "Sia",
+            "Cheap_thrills"
+        ],
+        "path": "songs_fr/Sia-Cheap_thrills.txt"
+    },
+    {
+        "lang": "fr",
+        "name": [
+            "Soolking",
+            "Suavemente"
+        ],
+        "path": "songs_fr/Soolking-Suavemente.txt"
+    },
+    {
+        "lang": "fr",
+        "name": [
             "Stephan_Eicher",
             "Combien_De_Temps"
         ],
@@ -6454,10 +6518,42 @@
     {
         "lang": "fr",
         "name": [
+            "Suzane",
+            "Je_t'accuse"
+        ],
+        "path": "songs_fr/Suzane-Je_t'accuse.txt"
+    },
+    {
+        "lang": "fr",
+        "name": [
+            "Suzane",
+            "Virile"
+        ],
+        "path": "songs_fr/Suzane-Virile.txt"
+    },
+    {
+        "lang": "fr",
+        "name": [
             "Taxi_Girl",
             "Cherchez_Le_Garcon"
         ],
         "path": "songs_fr/Taxi_Girl-Cherchez_Le_Garcon.txt"
+    },
+    {
+        "lang": "fr",
+        "name": [
+            "TeddyBear",
+            "Le_plus_beau"
+        ],
+        "path": "songs_fr/TeddyBear-Le_plus_beau.txt"
+    },
+    {
+        "lang": "fr",
+        "name": [
+            "TeddyBear",
+            "Les_chaussures_roses"
+        ],
+        "path": "songs_fr/TeddyBear-Les_chaussures_roses.txt"
     },
     {
         "lang": "fr",
